@@ -76,7 +76,26 @@ python design/make_icons.py
 - 反复给汽水音乐发「暂停」媒体键，会让它把自己的音轨音量降到 0（界面在播但没声音），
   所以「暂停音乐」默认关闭，详见 `android/README.md`。
 
+## 下载现成安装包
+
+不想自己编译的话，到 [Releases](../../releases/latest) 页面下载：
+
+| 文件 | 说明 |
+|---|---|
+| `qishui-auto-ad-2.5-setup.exe` | 电脑端安装程序，约 134 MB（含 adb、OCR 模型） |
+| `qishui-auto-ad-2.5-win64.exe` | 电脑端绿色版，单文件双击即用，约 117 MB |
+| `qishui-helper-0.8-android.apk` | 安卓端，约 120 KB（装完要在系统设置里开启无障碍） |
+
+Windows 版免管理员权限；安装程序会建桌面快捷方式、写卸载项。
+
 ## 声明
 
 仅供个人学习和技术研究使用。自动化操作第三方 App 可能违反其用户协议，账号风险自负；
 请遵守平台规则，不要用于批量、商业或盈利目的。
+
+## 许可证
+
+本项目采用 [GNU General Public License v3.0](LICENSE) 授权，Copyright (C) 2026 FrostStone。
+
+你可以自由使用、修改、分发，但**分发时必须同样以 GPL-3.0 开放源代码**并保留版权声明；
+本软件不含任何担保。完整条款见 [LICENSE](LICENSE)。
