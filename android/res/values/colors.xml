@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动图标背景色，与 design/make_icons.py 的 BG 保持一致 -->
+    <color name="ic_launcher_background">#5CED99</color>
+</resources>

@@ -1,0 +1,32 @@
+# 打包产物 / 依赖 / 调试数据——都不进仓库
+# （PyInstaller 单文件 exe 单个就上百 MB，超过 GitHub 100MB 单文件上限）
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller 构建产物
+qishui/build/
+qishui/build_setup/
+qishui/dist/
+qishui/installer/payload/
+*.spec.bak
+
+# Android 构建产物与依赖
+android/build/
+android/out/
+android/libs/
+android/debug.keystore
+
+# 本地工具（adb 等，README 里有下载说明）
+qishui/platform-tools/
+
+# 调试截图
+qishui/debug_clicks/
+**/debug_clicks/
+
+# 工作区记忆与会话数据
+.workbuddy/

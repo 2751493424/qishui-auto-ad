@@ -1,0 +1,7 @@
+debug_clicks/
+__pycache__/
+*.pyc
+*.bak
+
+# 调试截图单独放 debug_clicks/，别再全局忽略图片：
+# ui/icon.png 是界面左上角的品牌标记，必须进仓库
